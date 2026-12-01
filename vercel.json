@@ -1,6 +1,11 @@
 {
   "framework": null,
-  "buildCommand": "node scripts/build-living-edition.mjs",
-  "outputDirectory": "edition-output",
-  "trailingSlash": true
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "https://andreasegura.pureliveguy.chatgpt.site/$1"
+    }
+  ]
 }
